@@ -1,0 +1,13 @@
+# Guide contributeur
+
+## Build
+`make help` liste les cibles. Principales : `make dev` (développement), `make prod` puis `make run-prod` (serveur + frontend embarqué, port 7500).
+Tests backend : `cd backend && go test -race ./...`
+
+## Issues, labels, milestones
+- Labels : `type: *`, `area: *`, `prio: *`. Une issue = au moins un `type`, une `area`, une `prio`.
+- Chaque issue est rattachée à un milestone (v0.3.0 durcissement, v0.4.0 alignement modèle, v0.5.0 AIXM 5.1.1).
+- Le workflow *Project sync* ajoute l'issue au Project et renseigne Status/Area depuis le label `area:`.
+
+## Commits et PR
+Messages de commit en français, à l'impératif. Une PR suit le template (Quoi / Pourquoi / Test) et référence son issue (`Closes #n`).
