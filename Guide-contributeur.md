@@ -19,3 +19,5 @@ Chaque fichier source (`.go`, `.js`, `.jsx`) commence par :
 // Copyright (C) <année> <auteur>
 ```
 Les fichiers existants listent les quatre auteurs du projet AI30 ; les nouveaux fichiers ne portent que le nom de leur auteur.
+
+Un hook pre-commit (`.githooks/pre-commit`) refuse un commit si un `.go`, `.js` ou `.jsx` n'a pas cet en-tête. Il s'active avec `make install` (ou `git config core.hooksPath .githooks`).
