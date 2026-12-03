@@ -11,3 +11,11 @@ Tests backend : `cd backend && go test -race ./...`
 
 ## Commits et PR
 Messages de commit en français, à l'impératif. Une PR suit le template (Quoi / Pourquoi / Test) et référence son issue (`Closes #n`).
+
+## En-têtes de licence
+Chaque fichier source (`.go`, `.js`, `.jsx`) commence par :
+```
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) <année> <auteur>
+```
+Les fichiers existants listent les quatre auteurs du projet AI30 ; les nouveaux fichiers ne portent que le nom de leur auteur.
